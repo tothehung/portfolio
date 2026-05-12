@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thế Hưng — Backend & Blockchain Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="boot-screen">
+  <div id="boot-text"></div>
+</div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<canvas id="bg-canvas"></canvas>
+
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">TH<span>.dev</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Stack</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button id="theme-toggle" class="btn-theme" title="Toggle Light/Dark Mode">🌓</button>
+</nav>
+
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-tag">CS Student @ HCMUT · Ho Chi Minh City</div>
+
+    <h1 class="hero-name">
+      <span class="first">Tô Thế</span>
+      <span class="last" data-text="Hưng">Hưng</span>
+    </h1>
+
+    <div class="hero-role">
+      <span class="typing-wrapper">
+        &gt;&nbsp;<span id="typing-text"></span><span class="typing-cursor"></span>
+      </span>
+    </div>
+
+    <p class="hero-desc">
+      Passionate about building secure, scalable systems — from blockchain smart contracts 
+      and backend APIs to IoT ecosystems. I turn complex architecture into elegant code.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+  </div>
+
+  <div class="grid-deco">
+    <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+          <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#00e5ff" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+      <rect width="300" height="300" fill="url(#grid)"/>
+      <circle cx="150" cy="150" r="80" fill="none" stroke="#00e5ff" stroke-width="0.5" stroke-dasharray="4 8"/>
+      <circle cx="150" cy="150" r="120" fill="none" stroke="#00e5ff" stroke-width="0.3" stroke-dasharray="2 12"/>
+      <circle cx="150" cy="70" r="4" fill="#00e5ff"/>
+      <circle cx="230" cy="150" r="4" fill="#00ff88"/>
+      <circle cx="150" cy="230" r="4" fill="#ff6b35"/>
+    </svg>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-text">scroll</div>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div>
+    <div class="section-label reveal">About Me</div>
+    <h2 class="section-title reveal reveal-delay-1">
+      Code. Audit.<br>
+      <span class="highlight">Build.</span>
+    </h2>
+    
+    <p class="about-text reveal reveal-delay-2">
+      I'm a Computer Science student at HCMUT with a deep passion for backend architecture, 
+      blockchain security, and IoT ecosystems. I love building systems that are not just 
+      functional — but truly secure and scalable.
+    </p>
+    <p class="about-text reveal reveal-delay-3">
+      When I'm not crafting APIs or auditing smart contracts, you'll find me cooking 
+      traditional Vietnamese dishes, taking care of my cats, or planning my next adventure 🐈
+    </p>
+
+    <div class="stat-grid reveal reveal-delay-4">
+      <div class="stat-card">
+        <div class="stat-number">5+</div>
+        <div class="stat-label">Major Projects</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">6</div>
+        <div class="stat-label">Languages</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Tech Domains</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">∞</div>
+        <div class="stat-label">Curiosity</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-visual reveal">
+    <div class="avatar-frame">
+      <div class="avatar-ring"></div>
+      <div class="avatar-ring2"></div>
+      <div class="avatar-hex">
+        <img src="./z7193033775612_16da62d977190e830c16fbce08f98926.jpg" alt="Thế Hưng Avatar" class="avatar-img">
+      </div>
+      <div class="floating-badges">
+        <div class="badge-float">⬡ Blockchain</div>
+        <div class="badge-float">⚡ Go / Java</div>
+        <div class="badge-float">🔒 Security</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="h-rule"></div>
+
+<section id="skills">
+  <div class="skills-inner">
+    <div class="skills-header">
+      <div class="section-label reveal" style="justify-content:center">Tech Stack</div>
+      <h2 class="section-title reveal cipher-text" data-value="Tools of the Trade" style="text-align:center">Tools of the Trade</h2>
+    </div>
+
+    <div class="skill-categories">
+      <div class="skill-cat reveal">
+        <div class="skill-cat-icon">⚙️</div>
+        <div class="skill-cat-title">// Languages</div>
+        <div class="skill-tags">
+          <span class="skill-tag primary">Go</span>
+          <span class="skill-tag primary">Java</span>
+          <span class="skill-tag primary">Python</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag tertiary">Solidity</span>
+          <span class="skill-tag">C++</span>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal reveal-delay-1">
+        <div class="skill-cat-icon">🏗️</div>
+        <div class="skill-cat-title">// Frameworks</div>
+        <div class="skill-tags">
+          <span class="skill-tag primary">Gin</span>
+          <span class="skill-tag primary">Fiber</span>
+          <span class="skill-tag">Spring Boot</span>
+          <span class="skill-tag">FastAPI</span>
+          <span class="skill-tag">Django</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">React</span>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal reveal-delay-2">
+        <div class="skill-cat-icon">🗄️</div>
+        <div class="skill-cat-title">// Databases</div>
+        <div class="skill-tags">
+          <span class="skill-tag primary">PostgreSQL</span>
+          <span class="skill-tag secondary">MongoDB</span>
+          <span class="skill-tag">SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal reveal-delay-3">
+        <div class="skill-cat-icon">🛠️</div>
+        <div class="skill-cat-title">// DevOps & Tools</div>
+        <div class="skill-tags">
+          <span class="skill-tag primary">Docker</span>
+          <span class="skill-tag primary">Kubernetes</span>
+          <span class="skill-tag">Git / GitHub</span>
+          <span class="skill-tag">CI/CD</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">Swagger</span>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal reveal-delay-4">
+        <div class="skill-cat-icon">⛓️</div>
+        <div class="skill-cat-title">// Blockchain & Audit</div>
+        <div class="skill-tags">
+          <span class="skill-tag tertiary">Ethereum</span>
+          <span class="skill-tag tertiary">Slither</span>
+          <span class="skill-tag tertiary">Semgrep</span>
+          <span class="skill-tag tertiary">4naly3er</span>
+          <span class="skill-tag">Sepolia Testnet</span>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal reveal-delay-1">
+        <div class="skill-cat-icon">🔌</div>
+        <div class="skill-cat-title">// IoT & Systems</div>
+        <div class="skill-tags">
+          <span class="skill-tag secondary">Micro:bit</span>
+          <span class="skill-tag secondary">Yolobit</span>
+          <span class="skill-tag secondary">Adafruit IO</span>
+          <span class="skill-tag">ELK Stack</span>
+          <span class="skill-tag">Sensor Fusion</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="projects-inner">
+    <div class="section-label reveal">Journey</div>
+    <h2 class="section-title reveal cipher-text" data-value="Professional Exp">Professional Experience</h2>
+    
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-date">Present</div>
+        <h3 class="timeline-title">Backend & Blockchain Security Researcher</h3>
+        <p class="timeline-desc">Conducting smart contract security audits on Ethereum using Slither, Semgrep, and 4naly3er. Optimizing gas usage and developing backend systems using Go/Java.</p>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-date">2024 - 2025</div>
+        <h3 class="timeline-title">IoT Systems Developer</h3>
+        <p class="timeline-desc">Developed an IoT Gateway using Micro:bit and Yolobit, integrating real-time sensor data with automated alert systems via Telegram and Discord.</p>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-date">2023 - 2024</div>
+        <h3 class="timeline-title">Computer Science Student @ HCMUT</h3>
+        <p class="timeline-desc">Built a solid foundation in computer systems, algorithms, and data structures. Participated in and completed several major academic projects.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="background: var(--bg2);">
+  <div class="projects-inner">
+    <div class="section-label reveal">Featured Work</div>
+    <h2 class="section-title reveal">Projects that<br><span class="highlight">Matter</span></h2>
+
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-highlight">Security</div>
+        <div class="project-num">// 01</div>
+        <span class="project-icon">🛡️</span>
+        <h3 class="project-title glitch-text" data-text="w3goaudit_research">w3goaudit_research</h3>
+        <p class="project-desc">
+          Comprehensive smart contract security auditing pipeline. Built deep vulnerability analysis 
+          tools and caught critical bugs using industry-standard auditing stack. Optimized gas usage 
+          on Ethereum Sepolia testnet with multi-tool analysis.
+        </p>
+        <div class="project-stack">
+          <span class="stack-tag">Solidity</span>
+          <span class="stack-tag">Slither</span>
+          <span class="stack-tag">Semgrep</span>
+          <span class="stack-tag">solast-go</span>
+          <span class="stack-tag">Ethereum</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-num">// 02</div>
+        <span class="project-icon">📈</span>
+        <h3 class="project-title">OrderFlow</h3>
+        <p class="project-desc">
+          Full-stack order management system with robust backend architecture for complex business 
+          logic, transaction processing, and efficient resource management.
+        </p>
+        <div class="project-stack">
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">Vite</span>
+          <span class="stack-tag">Java</span>
+          <span class="stack-tag">SQL</span>
+          <span class="stack-tag">Docker</span>
+          <span class="stack-tag">Swagger</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-num">// 03</div>
+        <span class="project-icon">📂</span>
+        <h3 class="project-title">file-sharing-be</h3>
+        <p class="project-desc">
+          Secure, scalable backend service for web-based file sharing with RESTful API design.
+        </p>
+        <div class="project-stack">
+          <span class="stack-tag">Go</span>
+          <span class="stack-tag">REST</span>
+          <span class="stack-tag">PostgreSQL</span>
+          <span class="stack-tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-num">// 04</div>
+        <span class="project-icon">🏠</span>
+        <h3 class="project-title">IoT Gateway</h3>
+        <p class="project-desc">
+          Smart environment monitoring system with real-time sensor data, noise filtering, 
+          and automated alerts.
+        </p>
+        <div class="project-stack">
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">MongoDB</span>
+          <span class="stack-tag">Micro:bit</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-4">
+        <div class="project-num">// 05</div>
+        <span class="project-icon">📊</span>
+        <h3 class="project-title">CLM System</h3>
+        <p class="project-desc">
+          Centralized log management for distributed microservices with full observability 
+          and debugging infrastructure.
+        </p>
+        <div class="project-stack">
+          <span class="stack-tag">ELK</span>
+          <span class="stack-tag">Kubernetes</span>
+          <span class="stack-tag">Docker</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label reveal" style="justify-content:center">Get In Touch</div>
+    <h2 class="section-title reveal" style="text-align:center">
+      Let's build something<br><span class="highlight">great together</span>
+    </h2>
+    <p class="about-text reveal" style="text-align:center; margin-top: 1rem;">
+      Open to internships, collaborations, and interesting engineering challenges.
+    </p>
+    
+    <div class="reveal">
+      <a href="mailto:tothehung2204@gmail.com" class="contact-email">
+        tothehung2204@gmail.com
+      </a>
+    </div>
+
+    <form id="contact-form" class="reveal">
+      <input type="text" id="sender-name" name="name" placeholder="Your Name" required>
+      <input type="email" id="sender-email" name="email" placeholder="Your Email Address" required>
+      <textarea id="sender-message" name="message" rows="4" placeholder="Your Message..." required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+
+    <div class="social-links reveal">
+      <a href="mailto:tothehung2204@gmail.com" class="social-link">
+        📧 Email
+      </a>
+      <a href="https://github.com/tothehung" class="social-link" target="_blank">
+        ⬡ GitHub
+      </a>
+    </div>
+  </div>
+</section>
+<div id="konami-hint" class="floating-hint">
+  [ trace: ↑ ↑ ↓ ↓ ← → ← → B A ]
+</div>
+<div id="cat-hint" class="floating-hint">
+  [ press H to pet the cat ]
+</div>
+
+<div id="greeting-terminal">
+  <div class="terminal-header">
+    <div class="mac-btn close"></div>
+    <div class="mac-btn minimize"></div>
+    <div class="mac-btn maximize"></div>
+    <span class="terminal-title">system@thehung:~</span>
+  </div>
+  <div id="greeting-body"></div>
+</div>
+<footer>
+  <div id="greeting-terminal">
+  <div class="terminal-header">
+    <div class="mac-btn close" onclick="document.getElementById('greeting-terminal').classList.remove('active')"></div>
+    <div class="mac-btn minimize"></div>
+    <div class="mac-btn maximize"></div>
+    <span class="terminal-title">system@thehung:~</span>
+  </div>
+  <div id="greeting-body"></div>
+</div>
+
+<div id="easter-terminal">
+  <div class="terminal-header">
+    <div class="mac-btn close"></div>
+    <div class="mac-btn minimize"></div>
+    <div class="mac-btn maximize"></div>
+    <span class="terminal-title">w3goaudit@sepolia:~</span>
+  </div>
+  <div id="terminal-body"></div>
+</div>
+  <div class="footer-text">© 2026 <span>Tô Thế Hưng</span> — Built with passion & caffeine</div>
+  <div class="footer-text">HCMUT · Ho Chi Minh City, VN 🇻🇳</div>
+</footer>
+
+<script type="module" src="/main.js"></script>
+</body>
+</html>
